@@ -1,0 +1,29 @@
+div{
+    position: absolute;
+    left: 50%;
+    top: 30%;
+    transform: translate(-50%, -50%);
+    background-color:black;
+    text-align:center;
+    width: 720px;
+    height: 400px;
+    padding: 10px;
+    margin: 10px;
+}
+
+body{
+    background-color:black;
+}
+
+h1{
+    font-size: 25px;
+    color:azure;
+}
+
+p{
+    color:azure;
+}
+
+img{
+    border: 8px solid white;
+}
